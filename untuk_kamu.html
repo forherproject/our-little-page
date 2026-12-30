@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Untuk Kamu 🤍</title>
+<style>
+*{box-sizing:border-box} body{margin:0;font-family:system-ui,-apple-system,sans-serif;background:linear-gradient(145deg,#ffe4ec,#fff7fa 55%,#fce1f0);color:#553747;min-height:100vh}
+main{max-width:720px;margin:auto;padding:28px 18px 60px;text-align:center}
+.card{background:#ffffffd9;border:1px solid #fff;border-radius:25px;padding:25px 20px;box-shadow:0 12px 35px #b96b8b22;margin:18px 0}
+h1{font-size:clamp(2rem,7vw,3rem);margin:8px 0;color:#b94f7a} h2{color:#b94f7a}
+p{line-height:1.8;font-size:1.04rem}
+button{border:0;border-radius:999px;padding:13px 23px;background:#c65d88;color:white;font-size:1rem;font-weight:700;cursor:pointer}
+#story{display:none}.heart{font-size:2rem;animation:pulse 1.2s infinite alternate}
+@keyframes pulse{to{transform:scale(1.2)}} .float{animation:float 3s ease-in-out infinite alternate}
+@keyframes float{to{transform:translateY(-9px)}} .gallery{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin:18px 0}
+.photo{min-height:145px;border-radius:17px;background:linear-gradient(135deg,#f9c9da,#f5e6ee);display:flex;align-items:center;justify-content:center;padding:12px;color:#8c5269;font-size:.9rem;border:2px dashed #e6a9c1}
+.photo img{width:100%;height:100%;object-fit:cover;border-radius:14px}
+footer{font-size:.85rem;color:#9a7182;margin-top:28px}
+</style>
+</head>
+<body>
+<main>
+<section class="card" id="gate">
+<div class="heart">♡</div>
+<h1>ada sesuatu untuk kamu</h1>
+<p>sebelum melihat semuanya, anggap halaman ini sebagai pintu kecil menuju pesan spesial dariku.</p>
+<p><b>✨ tekan tombol di bawah untuk membuka ✨</b></p>
+<button onclick="openStory()">Buka pesan untukku 🤍</button>
+</section>
+
+<section id="story">
+<div class="card">
+<div class="heart float">♥</div>
+<h1>untuk kamu, tersayang</h1>
+<p>aku mungkin nggak selalu bisa merangkai kata dengan sempurna. tapi ada satu hal yang ingin selalu aku sampaikan: aku bersyukur bisa mengenal kamu.</p>
+<p>terima kasih sudah hadir, sudah berbagi cerita, dan sudah menjadi bagian dari hari-hariku. semoga kamu selalu punya alasan untuk tersenyum, selalu dikelilingi hal-hal baik, dan nggak pernah merasa sendirian menghadapi hari yang berat.</p>
+</div>
+<div class="card">
+<h2>beberapa kenangan kita 📸</h2>
+<p>Ganti kotak-kotak ini dengan foto kalian. Simpan foto di folder yang sama dengan file HTML, lalu ubah nama file foto di bagian kode.</p>
+<div class="gallery">
+<div class="photo">Foto 1 — ganti dengan foto kalian</div>
+<div class="photo">Foto 2 — ganti dengan foto kalian</div>
+<div class="photo">Foto 3 — ganti dengan foto kalian</div>
+<div class="photo">Foto 4 — ganti dengan foto kalian</div>
+</div>
+</div>
+<div class="card">
+<h2>dan satu hal lagi...</h2>
+<p>aku berharap kamu bahagia, bukan cuma hari ini, tapi juga di hari-hari berikutnya. kalau suatu saat dunia terasa melelahkan, semoga kamu tetap ingat bahwa kamu berharga dan pantas mendapatkan banyak hal baik.</p>
+<p>teruslah jadi dirimu sendiri. jangan lupa istirahat, jaga kesehatan, dan jangan terlalu keras pada diri sendiri.</p>
+<div class="heart">♡</div>
+<h2>semoga hari-harimu selalu indah.</h2>
+<p>— dari seseorang yang selalu mendoakan yang terbaik untukmu.</p>
+</div>
+</section>
+<footer>dibuat dengan tulus 🤍</footer>
+</main>
+<script>
+function openStory(){
+ document.getElementById('gate').style.display='none';
+ document.getElementById('story').style.display='block';
+ window.scrollTo({top:0,behavior:'smooth'});
+}
+</script>
+</body>
+</html>
